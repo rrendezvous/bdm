@@ -2,6 +2,10 @@
 
 A super cute, interactive React birthday card built for Ma! This project features colorful custom SVGs, bouncy animations, and three adorable party cats (a tilapia cat, a fat cow cat, and an orange cat) to celebrate her special day.
 
+![Opening the card](docs/01-start.webp)
+
+![The surprise](docs/02-surprise.webp)
+
 ## ✨ Features
 - **Custom Loading Screen:** A playful animated paw print loader with fading dots.
 - **Interactive Start Button:** A bouncy, friendly "Open your surprise!" button.
@@ -34,3 +38,7 @@ A super cute, interactive React birthday card built for Ma! This project feature
 
 ---
 *Created with love and lots of confetti!* 🎈
+
+## My role
+
+I made the card: the original SVG illustrations, the animation, the responsive layouts and the reduced-motion support. It was a personal project, July 2026.
